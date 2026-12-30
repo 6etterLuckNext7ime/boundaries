@@ -2,15 +2,4 @@
  
   
   
-  -very very insecure of myself, so don't expect me to have any reveals
-  - 
-  -i like gifting my friends, yet doesn't mean you can come up to me and ask for supporters, nitros, rbx,... 
-  -
-  -racist, peds, homophobic, etc.. dni
-  -
-  -under 13 dniuid pls
-  -
-  -please don't copy or take inspo of my creations unless i give you permission
-  -
-
-![description](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTffeJNRp4qnh3hHjkcvpqQQ2MHc4LNT5L05tbvgeusZ6L7HixWLSZD2Zg&s=10)
+![description](https://github.com/6etterLuckNext7ime/boundaries/blob/908fbad2594dc5d76ba61872af2c377637993979/Kh%C3%B4ng%20C%C3%B3%20Ti%C3%AAu%20%C4%90%E1%BB%815_20261231030543.png)
